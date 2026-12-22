@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+langchain
+langchain-community
+langchain-core
+langchain-openai
+langchain-text-splitters
+faiss-cpu
+pypdf
+rank-bm25
+sentence-transformers

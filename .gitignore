@@ -1,0 +1,8 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+backend/faiss_index/
+.streamlit/
+.DS_Store
